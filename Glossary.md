@@ -1,7 +1,7 @@
 | No translation required | Translation
 | :-----: | :-----: |
 | array | page -> পৃষ্ঠা |
-| class |
+| class | guide -> গাইড |
 | constructor |
 | context |
 | DOM |
