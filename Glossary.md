@@ -1,6 +1,6 @@
-| No translation required |
-| :-----: |
-| array |
+| No translation required | Translation
+| :-----: | :-----: |
+| array | page -> পৃষ্ঠা |
 | class |
 | constructor |
 | context |
