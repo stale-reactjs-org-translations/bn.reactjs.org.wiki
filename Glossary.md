@@ -2,7 +2,7 @@
 | :-----: | :-----: |
 | array | page -> পৃষ্ঠা |
 | class | guide -> গাইড |
-| constructor |
+| constructor |access -> প্রবেশ |
 | context |
 | DOM |
 | fragments |
