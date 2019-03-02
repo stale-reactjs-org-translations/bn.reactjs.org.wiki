@@ -4,7 +4,9 @@ List of commonly used words in English
 |-----| ----- | -----|
 | **A** |
 || Access | প্রবেশ |
+|| Algorithm | এলগরিদম |
 | **B** |
+|| Browser | ব্রাউজার |
 | **C** |
 || Component | কম্পোনেন্ট |
 || Container | কন্টেইনার |
@@ -16,19 +18,23 @@ List of commonly used words in English
 | **H** |
 | **I** |
 | **J** |
+|| Javascript| জাভাস্ক্রিপ্ট |
 | **K** |
 | **L** |
 | **M** |
+||Method|মেথড|
 | **N** |
 | **O** |
 ||Overview| সারমর্ম |
 | **P** |
-|| page | পৃষ্ঠা |
+|| Page | পৃষ্ঠা |
 | **Q** |
 | **R** |
+|| Reference | রেফারেন্স |
 ||Render| রেন্ডার |
 | **S** |
 | **T** |
+||Tutorial |টিউটোরিয়াল |
 | **U** |
 | **V** |
 | **W** |
