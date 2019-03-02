@@ -1,8 +1,46 @@
-| No translation required | Translation
-| :-----: | :-----: |
-| array | page -> পৃষ্ঠা |
-| class | guide -> গাইড |
-| constructor |access -> প্রবেশ |
+List of commonly used words in English
+
+|Letter|English | Bangla |
+|-----| ----- | -----|
+| **A** |
+|| Access | প্রবেশ |
+| **B** |
+| **C** |
+|| Component | কম্পোনেন্ট |
+|| Container | কন্টেইনার |
+| **D** |
+| **E** |
+| **F** |
+| **G** |
+|| Guide | গাইড |
+| **H** |
+| **I** |
+| **J** |
+| **K** |
+| **L** |
+| **M** |
+| **N** |
+| **O** |
+||Overview| সারমর্ম |
+| **P** |
+|| page | পৃষ্ঠা |
+| **Q** |
+| **R** |
+||Render| রেন্ডার |
+| **S** |
+| **T** |
+| **U** |
+| **V** |
+| **W** |
+| **X** |
+| **Y** |
+| **Z** |
+
+| No translation required |
+|-----|
+| array |
+| class |
+| constructor |
 | context |
 | DOM |
 | fragments |
