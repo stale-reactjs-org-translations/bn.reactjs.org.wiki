@@ -46,13 +46,14 @@ List of commonly used words in English
 | No translation required |
 |-----|
 | array |
+| bundle |
 | class |
 | constructor |
 | context |
 | DOM |
 | fragments |
 | HTML |
-| bundle |
+| instance |
 | package | 
 | props |
 | portal |
