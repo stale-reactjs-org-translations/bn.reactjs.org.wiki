@@ -5,6 +5,7 @@ List of commonly used words in English
 | **A** |
 || Access | প্রবেশ |
 || Algorithm | এলগরিদম |
+|| Attribute| ? |
 | **B** |
 || Browser | ব্রাউজার |
 | **C** |
@@ -33,8 +34,10 @@ List of commonly used words in English
 | **R** |
 || Reference | রেফারেন্স |
 ||Render| রেন্ডার |
+||Refactor| ? |
 | **S** |
 ||Section| অনুচ্ছেদে |
+||Siblings| ? |
 | **T** |
 ||Tutorial |টিউটোরিয়াল |
 | **U** |
