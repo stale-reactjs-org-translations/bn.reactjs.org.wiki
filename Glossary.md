@@ -18,6 +18,7 @@ List of commonly used words in English
 || Guide | গাইড |
 | **H** |
 | **I** |
+||Index | ? |
 | **J** |
 || Javascript| জাভাস্ক্রিপ্ট |
 | **K** |
