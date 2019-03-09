@@ -26,6 +26,7 @@ List of commonly used words in English
 | **M** |
 ||Method|মেথড|
 | **N** |
+||Nested | ? |
 | **O** |
 ||Output|আউটপুট|
 ||Overview| সারমর্ম |
