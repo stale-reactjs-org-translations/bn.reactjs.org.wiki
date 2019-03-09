@@ -33,6 +33,7 @@ List of commonly used words in English
 || Reference | রেফারেন্স |
 ||Render| রেন্ডার |
 | **S** |
+||Section| অনুচ্ছেদে |
 | **T** |
 ||Tutorial |টিউটোরিয়াল |
 | **U** |
