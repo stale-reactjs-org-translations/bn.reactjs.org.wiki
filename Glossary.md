@@ -51,6 +51,7 @@ List of commonly used words in English
 | constructor |
 | context |
 | DOM |
+|element |
 | fragments |
 | HTML |
 | instance |
