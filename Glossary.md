@@ -25,6 +25,7 @@ List of commonly used words in English
 ||Method|মেথড|
 | **N** |
 | **O** |
+||Output|আউটপুট|
 ||Overview| সারমর্ম |
 | **P** |
 || Page | পৃষ্ঠা |
