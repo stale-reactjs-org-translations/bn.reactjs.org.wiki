@@ -14,6 +14,7 @@ List of commonly used words in English
 || Define | নির্ধারণ |
 | **E** |
 | **F** |
+|| Feature | ফিচার |
 || Function | ফাংশন |
 | **G** |
 || Guide | গাইড |
@@ -42,6 +43,7 @@ List of commonly used words in English
 ||Section| অনুচ্ছেদ |
 ||Siblings| ? |
 | **T** |
+|| Try it on CodePen | CodePen এ চালিয়ে দেখুন |
 ||Tutorial |টিউটোরিয়াল |
 | **U** |
 | **V** |
