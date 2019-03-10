@@ -39,6 +39,7 @@ List of commonly used words in English
 || Reference | রেফারেন্স |
 ||Render| রেন্ডার |
 ||Refactor| ? |
+|| Replace | প্রতিস্থাপন |
 | **S** |
 ||Section| অনুচ্ছেদ |
 ||Siblings| ? |
