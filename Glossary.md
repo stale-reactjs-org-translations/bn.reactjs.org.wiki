@@ -14,6 +14,7 @@ List of commonly used words in English
 || Define | নির্ধারণ |
 | **E** |
 | **F** |
+|| Function | ফাংশন |
 | **G** |
 || Guide | গাইড |
 | **H** |
