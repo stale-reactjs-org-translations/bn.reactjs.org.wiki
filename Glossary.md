@@ -66,7 +66,8 @@ List of commonly used words in English
 | portal |
 | ref |
 | React | 
-| React Native | 
+| React Native |
+|Shallow Rendering|
 | strings |
 | state |
 | widgets |
