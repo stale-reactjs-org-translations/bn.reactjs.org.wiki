@@ -72,4 +72,5 @@ List of commonly used words in English
 | state |
 | widgets |
 | UI |
+|unit test|
 | key |
