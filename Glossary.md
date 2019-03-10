@@ -5,7 +5,6 @@ List of commonly used words in English
 | **A** |
 || Access | প্রবেশ |
 || Algorithm | এলগরিদম |
-|| Attribute| ? |
 | **B** |
 || Browser | ব্রাউজার |
 | **C** |
@@ -52,6 +51,7 @@ List of commonly used words in English
 | No translation required |
 |-----|
 | array |
+|attribute|
 | bundle |
 | class |
 | constructor |
