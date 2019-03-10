@@ -60,6 +60,7 @@ List of commonly used words in English
 | context |
 | DOM |
 |element |
+| encapsulate |
 | fragments |
 | HTML |
 | instance |
