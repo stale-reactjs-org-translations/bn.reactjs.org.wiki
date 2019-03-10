@@ -39,7 +39,7 @@ List of commonly used words in English
 ||Render| রেন্ডার |
 ||Refactor| ? |
 | **S** |
-||Section| অনুচ্ছেদে |
+||Section| অনুচ্ছেদ |
 ||Siblings| ? |
 | **T** |
 ||Tutorial |টিউটোরিয়াল |
