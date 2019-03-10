@@ -5,6 +5,7 @@ List of commonly used words in English
 | **A** |
 || Access | প্রবেশ |
 || Algorithm | এলগরিদম |
+|| App | অ্যাপ |
 | **B** |
 || Browser | ব্রাউজার |
 | **C** |
