@@ -11,6 +11,7 @@ List of commonly used words in English
 || Component | কম্পোনেন্ট |
 || Container | কন্টেইনার |
 | **D** |
+|| Define | নির্ধারণ |
 | **E** |
 | **F** |
 | **G** |
