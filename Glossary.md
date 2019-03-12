@@ -30,6 +30,7 @@ List of commonly used words in English
 ||Method|মেথড|
 | **N** |
 ||Nested | ? |
+|| Note | বিঃদ্রঃ |
 | **O** |
 ||Output|আউটপুট|
 ||Overview| সারমর্ম |
