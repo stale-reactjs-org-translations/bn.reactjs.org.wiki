@@ -80,6 +80,7 @@ List of commonly used words in English
 | React | 
 | React Native |
 |Shallow Rendering|
+|shim|
 | strings |
 | state |
 | widgets |
