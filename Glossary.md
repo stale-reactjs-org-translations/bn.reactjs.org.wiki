@@ -42,7 +42,7 @@ List of commonly used words in English
 | **R** |
 || Reference | রেফারেন্স |
 ||Render| রেন্ডার |
-||Refactor| ? |
+||Refactor| রিফ্যাক্টর |
 || Replace | প্রতিস্থাপন |
 | **S** |
 ||Section| অনুচ্ছেদ |
