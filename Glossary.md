@@ -6,9 +6,11 @@ List of commonly used words in English
 || Access | প্রবেশ |
 || Algorithm | এলগরিদম |
 || App | অ্যাপ |
+|| Assert | যাচাই | 
 | **B** |
 || Browser | ব্রাউজার |
 | **C** |
+||Child Component | অভ্যন্তরীণ কম্পোনেন্ট |
 || Component | কম্পোনেন্ট |
 || Container | কন্টেইনার |
 | **D** |
@@ -65,6 +67,7 @@ List of commonly used words in English
 | context |
 | DOM |
 |element |
+| Enzyme | 
 | encapsulate |
 | fragments |
 | HTML |
