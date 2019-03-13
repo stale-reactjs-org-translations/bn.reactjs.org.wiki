@@ -39,7 +39,8 @@ List of commonly used words in English
 ||Overview| সারমর্ম |
 | **P** |
 || Page | পৃষ্ঠা |
-|| Performance | পারফরমেন্স? |
+|| Performance | পারফরমেন্স |
+|| Project | প্রজেক্ট |
 | **Q** |
 | **R** |
 || Reference | রেফারেন্স |
