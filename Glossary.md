@@ -16,6 +16,7 @@ List of commonly used words in English
 | **D** |
 || Define | নির্ধারণ |
 | **E** |
+|| Environment | ইনভায়রনমেন্ট |
 | **F** |
 || Feature | ফিচার |
 || Function | ফাংশন |
