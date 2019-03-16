@@ -17,6 +17,7 @@ List of commonly used words in English
 || Define | নির্ধারণ |
 | **E** |
 || Environment | ইনভায়রনমেন্ট |
+|| Extract | পৃথক |
 | **F** |
 || Feature | ফিচার |
 || Function | ফাংশন |
@@ -69,7 +70,7 @@ List of commonly used words in English
 | constructor |
 | context |
 | DOM |
-|element |
+| element |
 | Enzyme | 
 | encapsulate |
 | fragments |
