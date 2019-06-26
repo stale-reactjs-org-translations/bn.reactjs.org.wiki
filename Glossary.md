@@ -11,6 +11,7 @@ List of commonly used words in English
 || Browser | ব্রাউজার |
 | **C** |
 ||Child Component | অভ্যন্তরীণ কম্পোনেন্ট |
+||Client | ক্লায়েন্ট |
 || Component | কম্পোনেন্ট |
 || Container | কন্টেইনার |
 | **D** |
@@ -50,6 +51,7 @@ List of commonly used words in English
 || Replace | প্রতিস্থাপন |
 | **S** |
 ||Section| অনুচ্ছেদ |
+||Server| সার্ভার |
 ||Siblings| ? |
 | **T** |
 || Try it on CodePen | CodePen এ চালিয়ে দেখুন |
