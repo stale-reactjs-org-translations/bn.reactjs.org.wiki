@@ -74,22 +74,23 @@ List of commonly used words in English
 | context |
 | DOM |
 | element |
-| Enzyme | 
 | encapsulate |
+| Enzyme | 
 | fragments |
 | HTML |
 | instance |
+| key |
 | package | 
-| props |
 | portal |
+| props |
 | ref |
 | React | 
 | React Native |
-|Shallow Rendering|
-|shim|
-| strings |
+| Shallow Rendering |
+| shim |
 | state |
+| strings |
 | widgets |
+| wrapper |
 | UI |
-|unit test|
-| key |
+| unit test |
