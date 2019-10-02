@@ -57,6 +57,7 @@ List of commonly used words in English
 || Try it on CodePen | CodePen এ চালিয়ে দেখুন |
 ||Tutorial |টিউটোরিয়াল |
 | **U** |
+|| Usage | ব্যবহারবিধি |
 | **V** |
 | **W** |
 | **X** |
