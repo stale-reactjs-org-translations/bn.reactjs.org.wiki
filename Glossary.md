@@ -54,6 +54,7 @@ List of commonly used words in English
 ||Server| সার্ভার |
 ||Siblings| ? |
 | **T** |
+|| Tips | পরামর্শ |
 || Try it on CodePen | CodePen এ চালিয়ে দেখুন |
 ||Tutorial |টিউটোরিয়াল |
 | **U** |
